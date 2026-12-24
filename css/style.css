@@ -1,9 +1,8 @@
 @font-face{font-family:PF;src:url(../assets/fonts/playfair-display-latin-400-normal.woff2);font-weight:400;font-style:normal;unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+2192}@font-face{font-family:PF;src:url(../assets/fonts/playfair-display-latin-ext-400-normal.woff2);font-weight:400;font-style:normal;unicode-range:U+100-2BA,U+1E00-1EFF}@font-face{font-family:PF;src:url(../assets/fonts/playfair-display-latin-400-italic.woff2);font-weight:400;font-style:italic;unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+2192}@font-face{font-family:PF;src:url(../assets/fonts/playfair-display-latin-ext-400-italic.woff2);font-weight:400;font-style:italic;unicode-range:U+100-2BA,U+1E00-1EFF}@font-face{font-family:PF;src:url(../assets/fonts/playfair-display-latin-900-normal.woff2);font-weight:900;font-style:normal;unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+2192}@font-face{font-family:PF;src:url(../assets/fonts/playfair-display-latin-ext-900-normal.woff2);font-weight:900;font-style:normal;unicode-range:U+100-2BA,U+1E00-1EFF}@font-face{font-family:GM;src:url(../assets/fonts/eb-garamond-latin-400-normal.woff2);font-weight:400;font-style:normal;unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+2192}@font-face{font-family:GM;src:url(../assets/fonts/eb-garamond-latin-ext-400-normal.woff2);font-weight:400;font-style:normal;unicode-range:U+100-2BA,U+1E00-1EFF}
-:root{--paper:#ece3cd;--ink:#181510;--blue:#53707c;--line:#181510aa}
+:root{--paper:#ece3cd;--ink:#181510;--forest:#2a3522;--moss:#536641;--line:#181510aa}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:#2a3522 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012' numOctaves='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .55 0 0 0 0 .42 1.6 0 0 0 -.55'/%3E%3C/filter%3E%3Crect width='600' height='600' filter='url(%23f)'/%3E%3C/svg%3E");color:var(--ink);font:1.15rem/1.55 GM,serif;padding:clamp(.6rem,3vw,3rem)}
-body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:20;opacity:.22;mix-blend-mode:multiply;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+body{background:var(--forest) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012' numOctaves='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .55 0 0 0 0 .42 1.6 0 0 0 -.55'/%3E%3C/filter%3E%3Crect width='600' height='600' filter='url(%23f)'/%3E%3C/svg%3E");background-position:center;background-size:cover;background-repeat:no-repeat;background-attachment:fixed;color:var(--ink);font:1.15rem/1.55 GM,serif;padding:clamp(.6rem,3vw,3rem)}
 .sheet-page{max-width:1180px;margin:auto;background:var(--paper);padding:0 clamp(1.2rem,4vw,3.2rem) 3rem;box-shadow:0 10px 50px #0008}
 img{display:block;max-width:100%}
 a{color:inherit}
@@ -17,12 +16,12 @@ h1{font-size:clamp(4rem,11vw,9.5rem);line-height:1;margin:1.5rem 0}
 h1 span{display:block}
 h1 span+span{padding-left:.55em}
 blockquote{font-style:italic;font-size:1.5rem;max-width:22ch;margin-bottom:2rem}
-.btn,button.pill,#copy{display:inline-block;font:inherit;font-size:.9rem;text-transform:uppercase;letter-spacing:.12em;color:inherit;background:none;border:1px solid var(--ink);border-radius:50%;padding:.9rem 2rem;text-decoration:none;cursor:pointer}
+.btn,button.pill{display:inline-block;font:inherit;font-size:.9rem;text-transform:uppercase;letter-spacing:.12em;color:inherit;background:none;border:1px solid var(--ink);border-radius:50%;padding:.9rem 2rem;text-decoration:none;cursor:pointer}
 .btn:hover,button.pill:hover,button[aria-pressed=true]{background:var(--ink)!important;color:var(--paper)!important}
 .collage{position:relative;padding:3rem 2rem 4rem}
 .collage .face{position:relative;width:100%;aspect-ratio:4/5;object-fit:cover}
 .torn{clip-path:polygon(3% 2%,17% 0,29% 3%,46% 1%,62% 4%,79% 0,97% 3%,100% 19%,96% 34%,99% 52%,97% 70%,100% 91%,88% 98%,71% 96%,55% 100%,39% 97%,22% 99%,4% 96%,0 80%,3% 63%,0 45%,4% 28%,0 12%)}
-.moon{position:absolute;top:0;left:0;width:42%;aspect-ratio:1;border-radius:50%;background:var(--blue)}
+.moon{position:absolute;top:0;left:0;width:42%;aspect-ratio:1;border-radius:50%;background:var(--moss)}
 .vine{position:absolute;right:-1.5rem;bottom:0;height:100%;z-index:2}
 .bit{position:absolute;z-index:3;filter:drop-shadow(6px 10px 8px #0007)}
 .bit.a{width:34%;left:-4%;bottom:0;rotate:-12deg}
@@ -59,18 +58,28 @@ h3{font:400 2rem/1.2 GM,serif;text-transform:uppercase}
 .tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:2rem}
 .shelf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem}
 .shelf figure{display:flex;flex-direction:column}
-.shelf .pic{display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);place-items:center;text-align:center;aspect-ratio:3/4;padding:1rem;color:#f3ecd8;background:radial-gradient(circle at 30% 20%,#6d7f7a,#2e3a32)}
+.shelf .pic{display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);place-items:center;text-align:center;aspect-ratio:3/4;padding:1rem;color:#f3ecd8;background:var(--forest)}
 .shelf .pic img{width:100%;height:100%;min-height:0;object-fit:contain;filter:drop-shadow(6px 10px 8px #0008)}
 .shelf figcaption{position:relative;flex:1;border:1px solid var(--line);border-top:0;padding:.6rem .8rem;font-size:.95rem;font-style:italic}
 .shelf figcaption b{display:block;font-style:normal;font-weight:400;text-transform:uppercase;letter-spacing:.1em}
 .about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:3rem;align-items:center}
 .about p{margin-bottom:1rem;font-size:1.3rem}
 .about img{width:100%;aspect-ratio:1;object-fit:cover;object-position:90% center}
-.big{font-size:clamp(1.1rem,2.4vw,1.5rem);margin-bottom:1rem;overflow-wrap:anywhere}
-#copy{vertical-align:middle}
+.big{font-size:1.15rem;margin-bottom:1rem;overflow-wrap:anywhere}
 @media(max-width:800px){.hero,.about,.release,.head{grid-template-columns:minmax(0,1fr)}.head{gap:1rem}h1{font-size:21vw}.release img{max-width:240px}.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .collage{padding:3rem 4.5rem 4rem 2rem}
 .collage .face{aspect-ratio:1;z-index:1}
 .vine{right:-1rem;z-index:0;height:105%}
 .bit.b{top:auto;bottom:0;right:14%}
+.collage>.vine,.player-art>.vine{display:none}
+.collage::after{content:"";position:absolute;right:-8rem;bottom:-.2rem;width:clamp(280px,32vw,380px);aspect-ratio:2/3;background:url("../assets/images/pressed-flower.png") center/contain no-repeat;mix-blend-mode:multiply;z-index:0;rotate:7deg;pointer-events:none}
+.player-art{width:min(400px,100%)}
+.player-art::after{content:"";position:absolute;right:-1rem;bottom:0;width:clamp(110px,13vw,145px);aspect-ratio:2/3;background:url("../assets/images/pressed-flower.png") center/contain no-repeat;mix-blend-mode:multiply;z-index:1;rotate:6deg;pointer-events:none}
+#hudba,#dilna,#kontakt{position:relative}
+#hudba .head,#dilna .head,#kontakt .head{padding-right:clamp(5rem,10vw,8rem)}
+#hudba::before,#dilna::before,#kontakt::before{content:"";position:absolute;background-position:center;background-repeat:no-repeat;background-size:contain;mix-blend-mode:multiply;pointer-events:none;z-index:0}
+#hudba::before{top:4.5rem;right:-.5rem;width:clamp(90px,12vw,135px);aspect-ratio:828/768;background-image:url("../assets/images/paper-raven.png");rotate:7deg}
+#dilna::before{top:3.5rem;right:0;width:clamp(72px,9vw,104px);aspect-ratio:1;background-image:url("../assets/images/paper-butterfly.png");rotate:12deg}
+#kontakt::before{top:2.5rem;right:1rem;width:clamp(82px,10vw,118px);aspect-ratio:736/722;background-image:url("../assets/images/sun-face.png");rotate:8deg}
+@media(max-width:800px){.hero{overflow-x:clip}.collage::after{right:-4rem;width:clamp(170px,54vw,220px)}#hudba .head,#dilna .head,#kontakt .head{padding-right:0}#hudba::before,#dilna::before,#kontakt::before{display:none}.player-art::after{width:110px}}

@@ -112,5 +112,3 @@ tabs($('crafts'),Object.keys(CRAFTS),i=>{
  $('shelf').innerHTML=Object.values(CRAFTS)[i].map(([f,n,m])=>`<figure><div class="pic"><img src="assets/images/${f}" alt="${n}"></div><figcaption><b>${n}</b>${m}</figcaption></figure>`).join('');
  $('shelf').querySelectorAll('img').forEach(img=>img.onerror=()=>img.replaceWith('Fotka brzy přibude'));
 });
-const btn=$('copy');btn.className='pill';
-btn.onclick=()=>navigator.clipboard.writeText('rad.cihak@gmail.com').then(()=>btn.textContent='Zkopírováno',()=>btn.textContent='Nepovedlo se');
