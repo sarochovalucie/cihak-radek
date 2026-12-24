@@ -43,7 +43,11 @@ h3{font:400 2rem/1.2 GM,serif;text-transform:uppercase}
 .release li button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:left}
 .release li button:hover,.release li button[aria-current=true]{font-style:italic;text-decoration:underline}
 #player{margin-top:1.5rem;padding-top:1.2rem;border-top:1px dashed var(--line)}
-audio{width:100%;margin:.6rem 0}
+.release>#player{grid-column:1/-1}
+.player-art{position:relative;width:min(360px,100%);height:280px;margin:.6rem 0}
+.player-art img.vine{right:0;bottom:0;width:auto;height:100%;aspect-ratio:auto;object-fit:contain;border:0;box-shadow:none;rotate:none;z-index:1}
+#youtube-player{position:relative;z-index:2;display:block;width:min(240px,calc(100% - 2.5rem));height:auto;aspect-ratio:1;margin:1.2rem 0 0 .8rem;border:0}
+#player #yt{display:block;width:fit-content;max-width:100%;margin:.6rem 0}
 #lyrics{white-space:pre-line;margin-top:.6rem}
 #standalone-songs{margin:1rem 0 2.5rem}
 #standalone-songs h3{margin-bottom:.8rem}
@@ -61,8 +65,8 @@ audio{width:100%;margin:.6rem 0}
 .shelf figcaption b{display:block;font-style:normal;font-weight:400;text-transform:uppercase;letter-spacing:.1em}
 .about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:3rem;align-items:center}
 .about p{margin-bottom:1rem;font-size:1.3rem}
-.about img{width:100%}
-.big{font-size:clamp(1.3rem,4vw,2.4rem);margin-bottom:1rem;overflow-wrap:anywhere}
+.about img{width:100%;aspect-ratio:1;object-fit:cover;object-position:90% center}
+.big{font-size:clamp(1.1rem,2.4vw,1.5rem);margin-bottom:1rem;overflow-wrap:anywhere}
 #copy{vertical-align:middle}
 @media(max-width:800px){.hero,.about,.release,.head{grid-template-columns:minmax(0,1fr)}.head{gap:1rem}h1{font-size:21vw}.release img{max-width:240px}.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
