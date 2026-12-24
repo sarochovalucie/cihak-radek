@@ -32,8 +32,11 @@ section{padding:3.5rem 0;border-top:1px solid var(--line);scroll-margin-top:1rem
 h2{font-size:clamp(2.8rem,7vw,5.5rem);line-height:1.05}
 .head p{border-left:1px solid var(--line);padding:.5rem 0 .5rem 2rem;font-style:italic;font-size:1.3rem;max-width:30ch}
 .release{display:grid;grid-template-columns:260px minmax(0,1fr);gap:2.5rem;margin-bottom:3rem}
+.album-cover{display:block}
 .release img{width:100%;aspect-ratio:1;object-fit:cover;border:8px solid #f7f1e0;box-shadow:0 4px 14px #0005;rotate:-1.5deg}
 h3{font:400 2rem/1.2 GM,serif;text-transform:uppercase}
+.album-title{color:inherit;text-decoration:none}
+.album-title:hover{text-decoration:underline}
 .release p{font-style:italic;margin-bottom:1rem}
 .release ol{columns:2 13rem;column-gap:2.5rem;padding-left:1.4rem}
 .release li{break-inside:avoid;padding:.2rem 0}
@@ -42,15 +45,20 @@ h3{font:400 2rem/1.2 GM,serif;text-transform:uppercase}
 #player{margin-top:1.5rem;padding-top:1.2rem;border-top:1px dashed var(--line)}
 audio{width:100%;margin:.6rem 0}
 #lyrics{white-space:pre-line;margin-top:.6rem}
-#releases+#player{margin-bottom:2rem}
+#standalone-songs{margin:1rem 0 2.5rem}
+#standalone-songs h3{margin-bottom:.8rem}
+.standalone-list{columns:2 13rem;column-gap:2.5rem;padding-left:1.4rem}
+.standalone-list li{break-inside:avoid;padding:.2rem 0}
+.standalone-list button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:left}
+.standalone-list button:hover,.standalone-list button[aria-current=true]{font-style:italic;text-decoration:underline}
+#player{margin-bottom:2rem}
 .tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:2rem}
 .shelf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem}
 .shelf figure{display:flex;flex-direction:column}
 .shelf .pic{display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);place-items:center;text-align:center;aspect-ratio:3/4;padding:1rem;color:#f3ecd8;background:radial-gradient(circle at 30% 20%,#6d7f7a,#2e3a32)}
 .shelf .pic img{width:100%;height:100%;min-height:0;object-fit:contain;filter:drop-shadow(6px 10px 8px #0008)}
-.shelf figcaption{position:relative;flex:1;border:1px solid var(--line);border-top:0;padding:.6rem 2rem .6rem .8rem;font-size:.95rem;font-style:italic}
+.shelf figcaption{position:relative;flex:1;border:1px solid var(--line);border-top:0;padding:.6rem .8rem;font-size:.95rem;font-style:italic}
 .shelf figcaption b{display:block;font-style:normal;font-weight:400;text-transform:uppercase;letter-spacing:.1em}
-.shelf figcaption::after{content:"→";position:absolute;right:.7rem;top:.6rem;font-style:normal}
 .about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:3rem;align-items:center}
 .about p{margin-bottom:1rem;font-size:1.3rem}
 .about img{width:100%}
